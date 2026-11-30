@@ -20,7 +20,7 @@ Draw a concentric Ø16 mm circle inside each Ø36 mm circle for the holes.
 Draw two tangent lines joining the top and bottom of the outer circles, then trim the inner arcs to form the slot shape.
 Apply tangent and symmetry constraints, then click Finish Sketch.
 
-![Step 1](images/step1_sketch_base_plate.png)
+[](images/step1_sketch_base_plate.png)
 
 ### Step 2: Extrude the base plate
 Select the outer profile (leaving the two holes unselected) and use the Extrude command.
@@ -28,47 +28,47 @@ Enter the thickness as 9 mm and choose New Body.
 Click OK. The slotted plate with two holes is created.
 Start a new sketch on the top face of the plate and draw a rectangle using the 2-Point Rectangle tool for the vertical block.
 
-![Step 2](images/step2_block_rectangle_sketch.png)
+[](images/step2_block_rectangle_sketch.png)
 
 ### Step 3: Extrude the vertical block and sketch the lug
 Extrude the rectangle upward to form the vertical block and choose Join.
 Create a sketch on the front face of the block.
 Draw the tapered lug outline with angled lines meeting a rounded end, and add a circle at the centre of the rounded end for the hole.
 
-![Step 3](images/step3_lug_outline_sketch.png)
+[](images/step3_lug_outline_sketch.png)
 
 ### Step 4: Extrude the lug
 Finish the sketch and click Extrude.
 Select the lug profile and enter -10 mm as the distance.
 Choose Join so the lug merges with the block. The hole is cut through the lug.
 
-![Step 4](images/step4_lug_extrude.png)
+[](images/step4_lug_extrude.png)
 
 ### Step 5: Sketch the boss circle
 Create a sketch on the top face of the lug.
 Draw a circle concentric with the hole, slightly larger than the lug end, to form the ring around the hole.
 Finish the sketch.
 
-![Step 5](images/step5_boss_circle_sketch.png)
+[](images/step5_boss_circle_sketch.png)
 
 ### Step 6: Extrude the boss
 Use Extrude on the ring profile and give it the required height.
 Choose Join. The raised cylindrical boss with the through hole is formed.
 
-![Step 6](images/step6_boss_extruded.png)
+[](images/step6_boss_extruded.png)
 
 ### Step 7: Draw the line for the rib
 Create a sketch on the side face of the block (or a mid-plane).
 Draw a line from the top of the block down to the edge of the base plate. This defines the slope of the triangular rib.
 
-![Step 7](images/step7_rib_line.png)
+[](images/step7_rib_line.png)
 
 ### Step 8: Create the triangular rib (final model)
 Complete the right triangle profile for the rib and finish the sketch.
 Click Extrude, enter a small thickness, and choose Join.
 The final component is obtained: slotted base plate with two holes, vertical block, tapered lug with boss, and a triangular rib.
 
-![Step 8](images/step8_final_model.png)
+[](images/step8_final_model.png)
 
 
 
